@@ -1,0 +1,6 @@
+{
+  "name": "task-progress",
+  "version": "0.1.0",
+  "description": "A progress bar above the prompt for the task you gave Claude",
+  "types": "./types/index.d.ts"
+}

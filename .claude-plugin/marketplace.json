@@ -1,0 +1,5 @@
+{
+  "name": "claude-aurora-progress",
+  "owner": { "name": "HopsDude" },
+  "plugins": [{ "name": "task-progress", "source": "./" }]
+}
