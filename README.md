@@ -2,6 +2,10 @@
 
 A Claude Code mod that shows the progress of the task you gave Claude, as an animated bar above the prompt.
 
+![The Aurora band filling up step by step, then a sparkle sweep when the task is done](docs/aurora.gif)
+
+In plain text:
+
 ```
 ◐ Translate the site  ›  Writing the footer
   ━━━━━ ━━━━━ ━━━━━ ━━━━━ ╌╌╌╌╌ ╌╌╌╌╌  3/6 · 50% · 1:24
@@ -35,7 +39,7 @@ claude plugin install task-progress --marketplace HopsDude/claude-aurora-progres
 
 In the desktop app: click + next to the prompt box, then Plugins, Add marketplace with `HopsDude/claude-aurora-progress`, then Add plugin.
 
-This repository is private: installing needs read access on GitHub and a git credential for github.com on your machine (`gh auth login`, then `gh auth setup-git`).
+Then restart Claude Code, or start a new session, and give Claude any task of 3 or more steps.
 
 ## Files
 
